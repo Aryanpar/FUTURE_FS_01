@@ -47,7 +47,7 @@ FUTURE_FS_01/
 
 ## 🌐 Live Demo
 
-👉 https://your-vercel-link.vercel.app
+👉 https://future-fs-01-eight-beta.vercel.app/
 
 ---
 
